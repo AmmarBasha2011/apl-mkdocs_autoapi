@@ -1,20 +1,20 @@
 {
-  "name": "mkdocs_autoapi",
-  "package": "mkdocs-autoapi",
-  "version": "1.0.0",
-  "title": "مكتبة mkdocs_autoapi — مكتبة mkdocs_autoapi للغة APL للغة APL",
-  "description": "مكتبة mkdocs_autoapi للغة APL. كلمات عربية للغة APL تلف حزمة mkdocs_autoapi.",
-  "entry": "mkdocs_autoapi_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mkdocs-autoapi"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mkdocs_autoapi"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mkdocs_autoapi"
+ "name": "mkdocs_autoapi",
+ "package": "mkdocs-autoapi",
+ "version": "1.0.0",
+ "title": "مكتبة mkdocs_autoapi للغة APL",
+ "description": "مكتبة mkdocs_autoapi للغة APL. كلمات عربية للغة APL تلف حزمة mkdocs_autoapi.",
+ "entry": "mkdocs_autoapi_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mkdocs-autoapi"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mkdocs_autoapi"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mkdocs_autoapi"
 }
