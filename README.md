@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة mkdocs_autoapi للغة APL
 
 مكتبة mkdocs_autoapi للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mkdocs_autoapi`.
